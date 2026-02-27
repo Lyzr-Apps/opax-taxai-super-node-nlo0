@@ -1,0 +1,144 @@
+{
+  "agent_name": "Tax Analysis Agent",
+  "agent_id": "69a1c069beee285d4ecc6044",
+  "description": "Analyzes uploaded bank statement CSV, salary inputs, investment sliders, and risk appetite to produce: tax efficiency score, Old vs New regime comparison, spending intelligence (income vs expense, savings rate, surplus), savings gap analysis, March panic alert assessment, and 3-year future tax projections.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "tax_efficiency_score": {
+      "score": "number",
+      "max_score": "number",
+      "breakdown": {
+        "section_80c_utilization": "number",
+        "section_80d_utilization": "number",
+        "regime_efficiency": "number",
+        "diversification_index": "number"
+      },
+      "improvement_suggestion": "string"
+    },
+    "regime_comparison": {
+      "old_regime_tax": "number",
+      "new_regime_tax": "number",
+      "recommended_regime": "string",
+      "savings_amount": "number",
+      "old_regime_effective_rate": "number",
+      "new_regime_effective_rate": "number"
+    },
+    "spending_intelligence": {
+      "monthly_income": "number",
+      "monthly_expenses": "number",
+      "savings_rate": "number",
+      "discretionary_spending_pct": "number",
+      "monthly_surplus": "number",
+      "investment_capacity": "string",
+      "monthly_data": [
+        {
+          "month": "string",
+          "income": "number",
+          "expenses": "number"
+        }
+      ]
+    },
+    "savings_gap": {
+      "total_potential_deductions": "number",
+      "current_deductions": "number",
+      "gap_percentage": "number",
+      "gaps": [
+        {
+          "section": "string",
+          "limit": "number",
+          "utilized": "number",
+          "remaining": "number"
+        }
+      ]
+    },
+    "march_panic_alert": {
+      "is_active": "boolean",
+      "severity": "string",
+      "message": "string",
+      "recommended_actions": [
+        "string"
+      ]
+    },
+    "future_projections": [
+      {
+        "year": "string",
+        "projected_income": "number",
+        "old_regime_tax": "number",
+        "new_regime_tax": "number",
+        "recommended_regime": "string"
+      }
+    ],
+    "tax_saved": "number",
+    "roi_impact": "string"
+  },
+  "example_response": {
+    "tax_efficiency_score": {
+      "score": 0,
+      "max_score": 0,
+      "breakdown": {
+        "section_80c_utilization": 0,
+        "section_80d_utilization": 0,
+        "regime_efficiency": 0,
+        "diversification_index": 0
+      },
+      "improvement_suggestion": "sample string"
+    },
+    "regime_comparison": {
+      "old_regime_tax": 0,
+      "new_regime_tax": 0,
+      "recommended_regime": "sample string",
+      "savings_amount": 0,
+      "old_regime_effective_rate": 0,
+      "new_regime_effective_rate": 0
+    },
+    "spending_intelligence": {
+      "monthly_income": 0,
+      "monthly_expenses": 0,
+      "savings_rate": 0,
+      "discretionary_spending_pct": 0,
+      "monthly_surplus": 0,
+      "investment_capacity": "sample string",
+      "monthly_data": [
+        {
+          "month": "sample string",
+          "income": 0,
+          "expenses": 0
+        }
+      ]
+    },
+    "savings_gap": {
+      "total_potential_deductions": 0,
+      "current_deductions": 0,
+      "gap_percentage": 0,
+      "gaps": [
+        {
+          "section": "sample string",
+          "limit": 0,
+          "utilized": 0,
+          "remaining": 0
+        }
+      ]
+    },
+    "march_panic_alert": {
+      "is_active": false,
+      "severity": "sample string",
+      "message": "sample string",
+      "recommended_actions": [
+        "sample string"
+      ]
+    },
+    "future_projections": [
+      {
+        "year": "sample string",
+        "projected_income": 0,
+        "old_regime_tax": 0,
+        "new_regime_tax": 0,
+        "recommended_regime": "sample string"
+      }
+    ],
+    "tax_saved": 0,
+    "roi_impact": "sample string"
+  }
+}

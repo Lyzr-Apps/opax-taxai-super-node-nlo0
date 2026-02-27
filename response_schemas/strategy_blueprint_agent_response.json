@@ -1,0 +1,66 @@
+{
+  "agent_name": "Strategy Blueprint Agent",
+  "agent_id": "69a1c069fd4a0d8eaf31900c",
+  "description": "Generates a personalized 6-month tax optimization plan with month-by-month investment actions (SIP, insurance, PPF, NPS allocations) based on the user's financial profile, risk appetite, and identified deduction gaps.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "strategy_title": "string",
+    "risk_profile": "string",
+    "monthly_budget": "number",
+    "total_additional_savings": "number",
+    "total_tax_impact": "number",
+    "months": [
+      {
+        "month_number": "number",
+        "month_label": "string",
+        "theme": "string",
+        "actions": [
+          {
+            "action": "string",
+            "instrument": "string",
+            "amount": "number",
+            "section": "string",
+            "tax_impact": "number",
+            "priority": "string"
+          }
+        ],
+        "month_total": "number"
+      }
+    ],
+    "summary": "string",
+    "key_recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "strategy_title": "sample string",
+    "risk_profile": "sample string",
+    "monthly_budget": 0,
+    "total_additional_savings": 0,
+    "total_tax_impact": 0,
+    "months": [
+      {
+        "month_number": 0,
+        "month_label": "sample string",
+        "theme": "sample string",
+        "actions": [
+          {
+            "action": "sample string",
+            "instrument": "sample string",
+            "amount": 0,
+            "section": "sample string",
+            "tax_impact": 0,
+            "priority": "sample string"
+          }
+        ],
+        "month_total": 0
+      }
+    ],
+    "summary": "sample string",
+    "key_recommendations": [
+      "sample string"
+    ]
+  }
+}

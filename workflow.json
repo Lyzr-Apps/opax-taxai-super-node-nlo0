@@ -1,0 +1,101 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Financial Data",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "tax_analysis_agent",
+        "type": "Agent",
+        "label": "Tax Analysis Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "strategy_blueprint_agent",
+        "type": "Agent",
+        "label": "Strategy Blueprint Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "report_generator_agent",
+        "type": "Agent",
+        "label": "Report Generator Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Dashboard Output",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "tax_analysis_agent"
+      },
+      {
+        "source": "tax_analysis_agent",
+        "target": "strategy_blueprint_agent"
+      },
+      {
+        "source": "strategy_blueprint_agent",
+        "target": "report_generator_agent"
+      },
+      {
+        "source": "report_generator_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "tax_analysis_agent",
+      "agent_id": "69a1c069beee285d4ecc6044",
+      "name": "Tax Analysis Agent",
+      "description": "Analyzes uploaded bank statement CSV, salary inputs, investment sliders, and risk appetite to produce: tax efficiency score, Old vs New regime comparison, spending intelligence, savings gap analysis, March panic alert assessment, and 3-year future tax projections.",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    },
+    {
+      "node_id": "strategy_blueprint_agent",
+      "agent_id": "69a1c069fd4a0d8eaf31900c",
+      "name": "Strategy Blueprint Agent",
+      "description": "Generates a personalized 6-month tax optimization plan with month-by-month investment actions based on user's financial profile, risk appetite, and identified deduction gaps.",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": false
+      }
+    },
+    {
+      "node_id": "report_generator_agent",
+      "agent_id": "69a1c06a3ab18859fbddcd2c",
+      "name": "Report Generator Agent",
+      "description": "Compiles income summary, deduction gap analysis, regime comparison, spending intelligence, and AI recommendations into a structured financial report for PDF export.",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "capabilities": {
+        "image_output": false,
+        "voice": false,
+        "file_output": true
+      }
+    }
+  ]
+}

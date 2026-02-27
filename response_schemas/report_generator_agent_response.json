@@ -1,0 +1,94 @@
+{
+  "agent_name": "Report Generator Agent",
+  "agent_id": "69a1c06a3ab18859fbddcd2c",
+  "description": "Compiles income summary, deduction gap analysis, regime comparison, spending intelligence, and AI recommendations into a structured financial report for PDF export.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "report_title": "string",
+    "generated_date": "string",
+    "executive_summary": "string",
+    "income_analysis": {
+      "annual_salary": "number",
+      "other_income": "number",
+      "total_taxable_income": "number",
+      "effective_tax_rate": "number"
+    },
+    "deduction_analysis": [
+      {
+        "section": "string",
+        "limit": "number",
+        "utilized": "number",
+        "gap": "number",
+        "utilization_rate": "number"
+      }
+    ],
+    "regime_comparison": {
+      "old_regime_tax": "number",
+      "new_regime_tax": "number",
+      "recommended": "string",
+      "potential_savings": "number",
+      "analysis": "string"
+    },
+    "spending_summary": {
+      "monthly_income": "number",
+      "monthly_expenses": "number",
+      "savings_rate": "number",
+      "monthly_surplus": "number",
+      "assessment": "string"
+    },
+    "strategy_summary": "string",
+    "key_recommendations": [
+      "string"
+    ],
+    "disclaimer": "string"
+  },
+  "example_response": {
+    "report_title": "sample string",
+    "generated_date": "sample string",
+    "executive_summary": "sample string",
+    "income_analysis": {
+      "annual_salary": 0,
+      "other_income": 0,
+      "total_taxable_income": 0,
+      "effective_tax_rate": 0
+    },
+    "deduction_analysis": [
+      {
+        "section": "sample string",
+        "limit": 0,
+        "utilized": 0,
+        "gap": 0,
+        "utilization_rate": 0
+      }
+    ],
+    "regime_comparison": {
+      "old_regime_tax": 0,
+      "new_regime_tax": 0,
+      "recommended": "sample string",
+      "potential_savings": 0,
+      "analysis": "sample string"
+    },
+    "spending_summary": {
+      "monthly_income": 0,
+      "monthly_expenses": 0,
+      "savings_rate": 0,
+      "monthly_surplus": 0,
+      "assessment": "sample string"
+    },
+    "strategy_summary": "sample string",
+    "key_recommendations": [
+      "sample string"
+    ],
+    "disclaimer": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
